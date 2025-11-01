@@ -23,15 +23,15 @@ public class Main {
             System.out.println(s);
         }
 
-        // Sort by name using custom selection sort
-        SelectionSort.selectionSort(students, new NameComparator());
+        // Sort by name using custom merge sort
+        MergeSort.mergeSort(students, new NameComparator());
         System.out.println("\nSorted by name:");
         for (Student s : students) {
             System.out.println(s);
         }
 
-        // Sort by rollno using custom selection sort (resort the same list)
-        SelectionSort.selectionSort(students, new RollNoComparator());
+        // Sort by rollno using custom merge sort (resort the same list)
+        MergeSort.mergeSort(students, new RollNoComparator());
         System.out.println("\nSorted by rollno:");
         for (Student s : students) {
             System.out.println(s);
